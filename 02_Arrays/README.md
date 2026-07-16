@@ -6,7 +6,7 @@ This folder contains my solutions to **Array** problems in **C++** as part of my
 
 ## 📌 Learning Status
 
-- 📚 Lectures: ⏳ Not Started
+- 📚 Lectures: 🔄 In Progress
 - 💻 Practice: ⏳ Not Started
 
 ---
