@@ -51,37 +51,10 @@ DSA/
 
 ---
 
-
-# 📈 Progress Tracker
-
-| Topic            |    Learning    |    Practice    |
-| :--------------- | :------------: | :------------: |
-| Pattern Printing |   ✅ Completed  | 🔄 In Progress |
-| Arrays           | 🔄 In Progress |  ⏳ Not Started |
-| Sorting          |  ⏳ Not Started |  ⏳ Not Started |
-| Binary Search    |  ⏳ Not Started |  ⏳ Not Started |
-| Strings          |  ⏳ Not Started |  ⏳ Not Started |
-| Recursion        |  ⏳ Not Started |  ⏳ Not Started |
-| Linked List      |  ⏳ Not Started |  ⏳ Not Started |
-| Stacks           |  ⏳ Not Started |  ⏳ Not Started |
-| Queues           |  ⏳ Not Started |  ⏳ Not Started |
-| Trees            |  ⏳ Not Started |  ⏳ Not Started |
-| Graphs           |  ⏳ Not Started |  ⏳ Not Started |
-
----
-
 # Learning Resources
 
 * Online Coding Platforms
 * Practice Problems
-
----
-
-# Goals
-
-* Build consistency through daily practice.
-* Prepare for coding interviews and placements.
-* Create a well-organized GitHub portfolio.
 
 ---
 
